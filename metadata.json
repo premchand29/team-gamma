@@ -1,0 +1,5 @@
+{
+  "name": "Smart Curriculum & Attendance App",
+  "description": "A smart application for managing student attendance via QR codes restricted by Wi-Fi, scheduling timetables, and engaging students with AI-powered skill-building tasks during leisure periods. Teachers can monitor attendance and performance.",
+  "requestFramePermissions": []
+}
